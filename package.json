@@ -1,7 +1,7 @@
 {
   "name": "bellepros440",
   "version": "1.0.0",
-  "description": "La Roue de Fortune — promotional spin-the-wheel game for Restaurant Bellepro's (Laval, QC). Runs as a website, an in-store kiosk, and an iOS/Android app.",
+  "description": "La Roue de Fortune \u2014 promotional spin-the-wheel game for Restaurant Bellepro's (Laval, QC). Runs as a website, an in-store kiosk, and an iOS/Android app.",
   "main": "index.js",
   "type": "module",
   "scripts": {
@@ -24,10 +24,10 @@
   "author": "Bellepros",
   "license": "ISC",
   "dependencies": {
-    "@capacitor/android": "^7.0.0",
+    "@capacitor/android": "^7.6.9",
     "@capacitor/core": "^7.0.0",
     "@capacitor/haptics": "^7.0.0",
-    "@capacitor/ios": "^7.0.0",
+    "@capacitor/ios": "^7.6.9",
     "@capacitor/local-notifications": "^7.0.0",
     "@capacitor/share": "^7.0.0",
     "@capacitor/splash-screen": "^7.0.0",
